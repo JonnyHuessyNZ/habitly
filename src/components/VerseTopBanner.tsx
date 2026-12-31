@@ -202,7 +202,7 @@ export const VerseTopBanner: React.FC<VerseTopBannerProps> = ({
               Weekly Bible Verse
             </h2>
             <p className="text-xs text-slate-500 dark:text-slate-400">
-              Load your 52-verse backlog in the Karteikasten.
+              Load your verse backlog in the flashcard system.
             </p>
           </div>
         </div>

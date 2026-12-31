@@ -20,7 +20,7 @@ export const BOX_LABELS: Record<LeitnerBox, { name: string; interval: string }> 
 };
 
 /**
- * Records a Karteikasten recall review.
+ * Records a flashcard recall review.
  * - Remembered: promotes to next box (up to Box 5) and schedules nextReviewDate.
  * - Missed: drops back to Box 1 (Learning mode) so it returns to active focus!
  */

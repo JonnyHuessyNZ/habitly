@@ -47,7 +47,7 @@ export interface HabitLog {
 }
 
 /**
- * Leitner Karteikasten boxes:
+ * Leitner flashcard boxes:
  * 0 = Backlog (queued ahead — unlimited)
  * 1 = Learning (current week's focus)
  * 2 = Review after 1 week

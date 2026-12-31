@@ -14,7 +14,7 @@ export default defineConfig({
         name: 'Habitly — Habit Fosterer & Bible Verses',
         short_name: 'Habitly',
         description:
-          'Introduce, foster, and internalize daily habits and memorize 52 Bible verses a year with a Leitner Karteikastensystem.',
+          'Introduce, foster, and internalize daily habits and memorize 52 Bible verses a year with a Leitner flashcard system.',
         theme_color: '#0f766e',
         background_color: '#f8fafc',
         display: 'standalone',

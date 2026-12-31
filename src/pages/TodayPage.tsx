@@ -239,12 +239,12 @@ export const TodayPage: React.FC<TodayPageProps> = ({
         <div className="rounded-2xl border border-dashed border-slate-300 bg-white p-8 text-center dark:border-slate-700 dark:bg-slate-900">
           <p className="text-base font-semibold text-slate-800 dark:text-slate-100">
             {habits.length === 0
-              ? 'Start building your 2027 habits'
+              ? 'Start building your habits'
               : 'No habits scheduled for today'}
           </p>
           <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
             {habits.length === 0
-              ? 'Add time-bound daily habits, WFH routines, 9-day fortnight schedules, or mindset focus areas.'
+              ? 'Add routines, goals, reminders, or other habits you want to build.'
               : 'Enjoy your off-day, or add a new habit anytime.'}
           </p>
           <button

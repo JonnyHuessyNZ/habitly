@@ -84,7 +84,7 @@ describe('Habit Strength EMA calculator', () => {
   });
 });
 
-describe('Leitner Box (Karteikasten) verse system', () => {
+describe('Leitner Box (flashcard) verse system', () => {
   const makeVerse = (id: string, box: BibleVerse['box'], nextReviewDate?: string): BibleVerse => ({
     id,
     reference: `Ref ${id}`,

@@ -184,7 +184,7 @@ export const VersesPage: React.FC<VersesPageProps> = ({ verses, settings }) => {
       <header className="mb-4 flex items-center justify-between">
         <div>
           <h1 className="text-xl font-bold tracking-tight text-slate-900 dark:text-white">
-            Verse Karteikasten
+            Verse Flashcards
           </h1>
           <p className="text-xs text-slate-500 dark:text-slate-400">
             5-box spaced repetition · Unlimited backlog
@@ -250,7 +250,7 @@ export const VersesPage: React.FC<VersesPageProps> = ({ verses, settings }) => {
         </button>
       )}
 
-      {/* 6-Slot Karteikasten Grid */}
+      {/* 6-Slot Flashcard Grid */}
       <div className="mb-4 grid grid-cols-3 gap-2">
         {BOXES.map((box) => {
           const active = selectedBox === box;
@@ -287,7 +287,7 @@ export const VersesPage: React.FC<VersesPageProps> = ({ verses, settings }) => {
           <Layers className="mx-auto h-8 w-8 text-slate-300 dark:text-slate-600" />
           <p className="mt-2 text-sm font-semibold text-slate-700 dark:text-slate-200">
             {verses.length === 0
-              ? 'Your Karteikasten is empty'
+              ? 'Your flashcards are empty'
               : 'No verses in this box'}
           </p>
           <p className="mt-1 text-xs text-slate-500 dark:text-slate-400">
