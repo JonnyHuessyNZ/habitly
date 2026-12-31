@@ -1,6 +1,6 @@
 # Habitly
 
-Personal mobile-first PWA to introduce, foster, and internalize habits — paired with a 52-verse/year Bible **flashcard system** (Leitner spaced-repetition box).
+Personal mobile-first PWA to introduce, foster, and internalize habits — paired with a Bible **flashcard system** (Leitner spaced-repetition box).
 
 ## Key Features
 - **Habit Strength (0–100%)**: Uses an exponential moving average over *scheduled* days (inspired by Loop Habit Tracker) rather than punitive streaks.
